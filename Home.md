@@ -1,4 +1,4 @@
-##  [ESTsoft] 백엔드 개발
+##  [ESTsoft] 백엔드 개발(서울)
 * 업무 담당
    - 신규 AI 서비스 프로젝트 기능을 구현합니다.
 
@@ -31,7 +31,7 @@
    - RabbitMQ 등을 활용한 비동기 메시지 기반 개발 경험이 있으신 분
 
 
-## [하이데브] Django, Flask 파이썬 계열, Node.js 계열 백엔드 개발자
+## [하이데브] Django, Flask 파이썬 계열, Node.js 계열 백엔드 개발자(부산)
 
 * 자격 조건
    - Django, Flask AND/OR Node.js, Express AND/OR Java Spring 기반 REST API 개발 경험
@@ -60,3 +60,27 @@
    - AWS Lambda, AWS SQS, AWS API Gateway 사용 경험
 
    - GraphQL 사용 경험
+
+## [릴리커버] 백엔드 경력 개발자 모집(대구)
+
+* 자격 조건
+   - Python에 대한 이해
+
+   - MariaDB에 대한 이해
+
+   - RESTful API에 대한 이해
+
+   - Python 1년이상 실무 개발 경험
+
+우대사항
+   - PostgreSQL에 대한 이해
+
+   - Git 형상 관리 경험
+
+   - TensorFlow 및 TensorFlow Tools의 이해
+
+   - Cloud Platform에 대한 이해
+
+   - Flask Framework에 대한 이해
+
+   - 새로운 기술에 호기심이 많고 공유하시는 분
